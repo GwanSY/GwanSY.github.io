@@ -80,13 +80,13 @@ order: 4
 [//]: # (<picture>)
 
 [//]: # ()
-[//]: # (  <source media="&#40;prefers-color-scheme: light&#41;" srcset="/assets/svg/github-contribution-grid-snake.svg">)
+[//]: # (  <source media="&#40;prefers-color-scheme: light&#41;" srcset="https://raw.githubusercontent.com/GwanSY/GwanSY.github.io/output/github-contribution-grid-snake.svg">)
 
 [//]: # ()
-[//]: # (  <source media="&#40;prefers-color-scheme: dark&#41;" srcset="/assets/svg/github-contribution-grid-snake-dark.svg">)
+[//]: # (  <source media="&#40;prefers-color-scheme: dark&#41;" srcset="https://raw.githubusercontent.com/GwanSY/GwanSY.github.io/output/github-contribution-grid-snake-dark.svg">)
 
 [//]: # ()
-[//]: # (  <img alt="github contribution grid snake animation" src="/assets/svg/github-contribution-grid-snake-dark.svg">)
+[//]: # (  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GwanSY/GwanSY.github.io/output/github-contribution-grid-snake-dark.svg">)
 
 [//]: # ()
 [//]: # (</picture>)
